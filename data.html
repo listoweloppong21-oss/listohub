@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data & Airtime | LISTO HUB</title>
+    <link rel="stylesheet" href="style.css">
+   <script type="module" src="script.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">LISTO<span>HUB</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a href="login.html" class="login-btn">Login</a>
+    </header>
+
+    <section class="data-hero">
+        <p>WELCOME TO LISTO HUB</p>
+        <h1>Data & Airtime Services</h1>
+        <p>Explore available data packages and airtime services.</p>
+    </section>
+
+    <main class="data-main">
+
+        <div class="data-heading">
+            <h2>Available Data Packages</h2>
+            <p>Select a package to see it in your order form.</p>
+        </div>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <h3>1GB Data</h3>
+                <p class="package-price">GH₵ 3.00</p>
+                <p>1GB data bundle</p>
+                <button class="package-btn"
+                    data-package="1GB Data"
+                    data-price="3">
+                    Select Package
+                </button>
+            </div>
+
+            <div class="package-card">
+                <h3>2GB Data</h3>
+                <p class="package-price">GH₵ 7.00</p>
+                <p>2GB data bundle</p>
+                <button class="package-btn"
+                    data-package="2GB Data"
+                    data-price="7">
+                    Select Package
+                </button>
+                </div>
+                <div class="package-card">
+                <h3>3GB Data</h3>
+                <p class="package-price">GH₵ 14.00</p>
+                <p>3GB data bundle</p>
+                <button class="package-btn"
+                    data-package="3GB Data"
+                    data-price="14">
+                    Select Package
+                    </button>
+                    </div>
+                    <div class="package-card">
+                <h3>4GB Data</h3>
+                <p class="package-price">GH₵ 17.00</p>
+                <p>4GB data bundle</p>
+                <button class="package-btn"
+                    data-package="4GB Data"
+                    data-price="17">
+                    Select Package
+                    </button>
+                    </div>
+                    <div class="package-card">
+                <h3>5GB Data</h3>
+                <p class="package-price">GH₵ 20.00</p>
+                <p>5GB data bundle</p>
+                <button class="package-btn"
+                    data-package="5GB Data"
+                    data-price="20">
+                    Select Package
+                    </button>
+            </div>
+
+            <div class="package-card">
+                <h3>Airtime</h3>
+                <p class="package-price">Choose amount</p>
+                <p>Request an airtime amount</p>
+                <button class="package-btn"
+                    data-package="Airtime"
+                    data-price="0">
+                    Select Package
+                </button>
+            </div>
+
+        </div>
+
+        <section class="order-section" id="order">
+            <h2>Place Your Order</h2>
+            <p>This is a demonstration order form. It does not process payments.</p>
+
+            <form id="dataOrderForm">
+<input type="hidden" id="orderStatus" value="Pending">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName"
+                    placeholder="Enter your name" required>
+
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone"
+                    placeholder="Enter your phone number" required>
+
+                <label for="selectedPackage">Selected Package</label>
+                <input type="text" id="selectedPackage"
+                    placeholder="Choose a package above" readonly required>
+
+                <label for="packagePrice">Package Price</label>
+                <input type="text" id="packagePrice"
+                    placeholder="Package price" readonly>
+<label for="airtimeAmount">Airtime Amount (GH₵)</label>
+<input
+    type="number"
+    id="airtimeAmount"
+    placeholder="Enter airtime amount"
+    min="1"
+>
+                <button type="submit" class="order-btn">
+                    Submit Demo Order
+                </button>
+
+                <p id="orderMessage" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <p class="back-home">
+            <a href="index.html">← Back to LISTO HUB homepage</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <h2>LISTO<span>HUB</span></h2>
+        <p>One Platform. Many Possibilities.</p>
+        <p>&copy; 2026 LISTO HUB. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

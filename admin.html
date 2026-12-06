@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LISTO HUB | Admin Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #eef3f9;
+        }
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #082d59;
+    color: white;
+    padding: 25px 15px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #164779;
+}
+
+.admin-content {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 700px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+        header {
+            background: #082d59;
+            color: white;
+            padding: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-size: 23px;
+        }
+
+        #logoutBtn {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .welcome {
+            margin-bottom: 25px;
+        }
+
+        .welcome h2 {
+            color: #082d59;
+            margin-bottom: 8px;
+        }
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            color: #082d59;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+#totalOrders,
+#pendingOrders,
+#completedOrders {
+    font-size: 32px;
+    font-weight: bold;
+    color: #082d59;
+    margin-top: 10px;
+}
+        .status {
+            margin-top: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .status h3 {
+            color: #082d59;
+            margin-bottom: 10px;
+        }
+        .orders-table {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.orders-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.orders-table th {
+    background: #082d59;
+    color: white;
+}
+
+.orders-table td {
+    color: #555;
+}
+    </style>
+</head>
+
+<body>
+<body>
+
+<div class="admin-layout">
+
+<aside class="sidebar">
+    <h2>LISTO HUB</h2>
+
+    <a href="#dashboard">Dashboard</a>
+    <a href="#data">Data & Airtime</a>
+    <a href="#education">Education</a>
+    <a href="#jobs">Jobs & Careers</a>
+    <a href="#business">Business Directory</a>
+    <a href="#photography">Photography</a>
+    <a href="#announcements">Announcements</a>
+    <a href="#orders">Customer Orders</a>
+</aside>
+
+<div class="admin-content">
+
+<header>
+<header>
+    <h1>LISTO HUB Admin Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+</header>
+
+<main id="dashboard"></main>
+
+    <section class="welcome">
+        <h2>Welcome, Administrator!</h2>
+        <p>Manage and monitor your LISTO HUB website from here.</p>
+    </section>
+
+<section class="dashboard-grid">
+    <div class="card">
+        <h3>Total Orders</h3>
+        <p id="totalOrders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Pending Orders</h3>
+        <p id="pendingOrders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed Orders</h3>
+        <p id="completedOrders">0</p>
+    </div>
+</section>
+
+    <section class="dashboard-grid">
+
+        <div class="card" id="data"></div>
+            <h3>Data & Airtime</h3>
+            <p>Manage data bundles and airtime services.</p>
+        </div>
+
+        <div class="card" id="education">
+    <h3>Education</h3>
+            
+            <p>Manage learning materials and quizzes.</p>
+        </div>
+
+        <div class="card" id="jobs">
+    <h3>Jobs & Careers</h3>
+            <p>Manage job and career information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Directory</h3>
+            <p>Manage business information and listings.</p>
+        </div>
+
+        <div class="card">
+            <h3>Photography</h3>
+            <p>Manage photography service information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Announcements</h3>
+            <p>Manage important website announcements.</p>
+        </div>
+
+    </section>
+
+<section class="status" id="orders">
+    <h3>Customer Orders</h3>
+
+    <p>Monitor and manage customer orders from here.</p>
+
+<div class="orders-table">
+    <table>
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Package</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="ordersList">
+            <tr>
+                <td colspan="4">No demo orders available yet.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</section>
+
+    <section class="status">
+        <h3>Website Status</h3>
+        <p>LISTO HUB dashboard created successfully.</p>
+        <p>Content management features will be added next.</p>
+    </section>
+
+</main>
+
+</div>
+</div>
+
+<script type="module">
+    import { auth } from "./firebase.js";
+    import {
+        onAuthStateChanged,
+        signOut
+    } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-auth.js";
+
+    onAuthStateChanged(auth, function(user) {
+        if (!user) {
+            window.location.replace("login.html");
+        }
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", async function() {
+        await signOut(auth);
+        window.location.replace("login.html");
+    });
+</script>
+
+</body>
+</html>
